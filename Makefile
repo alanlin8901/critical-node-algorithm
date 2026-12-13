@@ -4,7 +4,7 @@ CXXFLAGS_11 = -std=c++11 -O3
 CXXFLAGS_14 = -std=c++14 -O3
 CXXFLAGS_17 = -std=c++17 -O3
 
-all:	main	optimum	exactsm	approxisc	random_walk	approxisc
+all:	main	optimum	exactsm	approxisc	fasticm	random_walk
 
 main:	code/main.cpp code/graph_utils.cpp
 	$(CXX)	$(CXXFLAGS_17)	$(DEPEND)	code/main.cpp	code/graph_utils.cpp	-o	output/main		
